@@ -40,4 +40,4 @@ The **Deploy** workflow is started by hand from the Actions tab and runs in the 
 
 ## Dependencies
 
-Dependabot opens grouped pull requests each Sunday for npm, pip and GitHub Actions. Major versions are left for a person to pick up, since they are the ones that change behaviour.
+Dependabot opens grouped pull requests on the first day of each month for npm, pip and GitHub Actions. Major versions are left for a person to pick up, since they are the ones that change behaviour.
