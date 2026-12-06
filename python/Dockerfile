@@ -1,7 +1,7 @@
 # the container the scheduler's "containers" route runs. It is the same entry point as the
 # workflow, so both routes mirror identically and either can stand in for the other.
 # pinned by digest so a rebuild gets the same base. Dependabot moves the digest forward.
-FROM python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git git-lfs ca-certificates \
