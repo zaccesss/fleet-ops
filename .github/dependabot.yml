@@ -1,4 +1,4 @@
-# weekly dependency updates for every ecosystem in this repository: the npm workspace, the Python
+# monthly dependency updates for every ecosystem in this repository: the npm workspace, the Python
 # lock files, the runner image's base and the GitHub Actions the workflows use. Major versions are
 # ignored so a breaking change is always picked up by hand. The base image also ignores minor
 # versions, since those move to a new Python release.
@@ -8,8 +8,7 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 5
@@ -28,8 +27,7 @@ updates:
   - package-ecosystem: "pip"
     directory: "/python"
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 5
@@ -49,8 +47,7 @@ updates:
   - package-ecosystem: "docker"
     directory: "/python"
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 2
@@ -65,8 +62,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 5
