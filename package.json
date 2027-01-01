@@ -29,5 +29,8 @@
     "test": "vitest run",
     "coverage": "vitest run --coverage",
     "register-commands": "tsx packages/chatops/scripts/register.ts"
+  },
+  "overrides": {
+    "ws": "^8.23.4"
   }
 }
